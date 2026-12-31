@@ -98,7 +98,7 @@ Inference Tables automatically capture serving endpoint request/response payload
 ## Practice more
 
 - Explained sample questions (no sign-up): [Read Databricks GenAI practice questions](https://passitstudy.com/en/certifications/databricks_genai/practice/) ([ES](https://passitstudy.com/certifications/databricks_genai/practice/) | [PT-BR](https://passitstudy.com/pt-br/certifications/databricks_genai/practice/))
-- Free 20-question timed mock exam: [Start free Databricks GenAI practice exam](https://passitstudy.com/en/demo/databricks_genai/#demo)
+- Free 20-question timed mock exam: [Start free Databricks GenAI practice exam](https://passitstudy.com/en/exam/databricks_genai/)
 - Full Databricks GenAI study pack (554 explained questions, 120 flashcards, 68 cheatsheet cards, and 6-chapter guide in EN/ES/PT, EUR 2.99 one-time): [PassIT Databricks GenAI page](https://passitstudy.com/en/certifications/databricks_genai/)
 
 ## Related free study guides
